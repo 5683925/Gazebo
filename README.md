@@ -65,7 +65,7 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/Twist ...
 9.后续计划：添加 Camera 传感器与图像话题桥接、多机器人仿真（命名空间隔离）、自定义仓库/走廊世界场景（非 empty_world）
 
 10.Sim-to-Real 实机部署阶段
- 硬件选型与组装：树莓派 4B + RPLIDAR A1 + 差速底盘 + 电机驱动
+ 硬件选型与组装：树莓派 5 + RPLIDAR A1 + 差速底盘 + 电机驱动
 驱动迁移：将 Gazebo 差速驱动插件替换为实体电机驱动节点（diff_drive_controller + ros2_control）
  传感器适配：实机 LiDAR 数据接入 /scan 话题，与仿真参数对齐
 Sim-to-Real 参数调优：对比仿真与实机的里程计漂移、雷达噪声、定位精度差异

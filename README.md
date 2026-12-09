@@ -1,3 +1,5 @@
+[中文](README.md) | [English](README_EN.md)
+
 1.项目：Gazebo差速驱动机器人仿真项目
 基于ROS2 humble 和 Gazebo Sim (Fortress)搭建的差速驱动机器人仿真环境，目标是实现完整的自主导航流程（建图、定位、路径规划）。
 
